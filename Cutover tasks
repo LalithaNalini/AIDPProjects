@@ -1,0 +1,18 @@
+1] Shutdown MT on OCI
+2] Database Precheck
+3] Drop Schemas from OCI DB
+4] Take export of Schema from Source DB
+5] FTP the Files from Source OMCS to Target OCI
+6] import the schema in OCI Target DB
+7] Count of invalid in target
+8] Re-import soainfra schema to fix few missing dependent objects;
+9] Copy and Reimport soainfra
+10] Grant permission to soainfra and ess schema
+11] Fix Invalid
+12] Enable Queues 
+13] Compare Invalid
+14] Start MT on OCI
+15] Deploy OSB code
+16] PKSM Changes
+17] Health check
+18] Stop OMCS SOA
